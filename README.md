@@ -1,7 +1,7 @@
 # My first Repository
 1. Project Description
-
-2. Project Objectives
+An online shopping platform that allows customers to create accounts, browse available products, search for items, manage shopping carts and place orders conveniently.
+3. Project Objectives
 
 Understand the principles of Agile methodology.
 Prioritize Project requirements.
