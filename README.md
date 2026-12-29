@@ -3,7 +3,7 @@
  
 An online shopping platform that allows customers to create accounts, browse available products, search for items, manage   shopping carts and place orders conveniently.
 
-3. Project Objectives
+2. Project Objectives
 
 Understand the principles of Agile methodology.
 Prioritize Project requirements.
@@ -20,7 +20,11 @@ Shopping cart functionality.
 Order placement.
 Order confirmation.
 
-4. Scrum Team Organization
+4. Development Methodology
+
+The team will follow the Agile Scrum framework to organize development into Sprints, define requirements through user stories, manage tasks using a Product Backlog, track progress through GitHub task boards, and evaluate work through Sprint Reviews and Retrospectives.
+
+5. Scrum Team Organization
 
 Product Owner
  Name: Hilina Tesfaye
@@ -41,5 +45,10 @@ GitHub Username: eldanamekbib27
 Name: Elshaday Samuel
 GitHub Username:
 
-4. Tools and Technologies
+6. Tools and Technologies
+
+Backlog
+To Do
+In Progress
+Done
 
